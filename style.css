@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+
+}
+.menu-lindo{
+    background-color: #56fff7; /* cor de fundo menu */
+    text-align: right;/* coloque os itens á direita */
+    padding: 15px 0; /* espaço interno */
+    position: fixed; /* Menu fica fixo no topo ao rolar a página */
+    width: 100%; /* ocupa toda a largura */
+    top: 0; /* fixa no topo */
+    left: 0;
+    z-index: 10; /* fica acima do conteúdo */
+}
+.menu-lindo ul{
+    list-style: none; /*Remove marcadores da lista*/
+    margin: 0;
+    padding: 0;
+}
+.menu-lindo li{
+    display: inline;/*Itens lado a lado*/
+   margin: 0 15px;/*Espaço entre os itens*/
+}
+.menu-lindo a{
+    color: beige;/*cor do texto*/
+    text-decoration: none;/*remove sublinhado*/
+    font-weight: bold;
+   }
+   /*efeito ao passar o mouse*/
+.menu-lindo a:hover{
+    text-decoration: underline;
+    color: black;
+    font-size: 22px;
+}
+/*----------- SEÇÃO SOBRE ------------*/
+.sobre {
+    background-color: aliceblue; /*Fundo claro para destacar a seção*/
+    padding: 80px 20px; /* Espaçamento interno da seção */
+}
+/* Container principal que organiza colunas */
+.container-sobre {
+    display: flex; /* Ativa o Flexbox para alinhar colunas lado a lado */
+    align-items: center; /*Alinha verticalmente no centro */
+    justify-content: center; /*Centraliza horizontalmente */
+    gap: 40px; /*Espaço entre imagem e texto */
+    flex-wrap: wrap; /*Faz os elementos quebrarem linha em telas menores (responsivo) */
+}
+/* Coluna do texto */
+.sobre-texto {
+    max-width: 600px; /* Limita largura do texto para melhor leitura */
+}
+/* Estilo do título principal da seção */
+.sobre-texto h2 {
+    color: rgb(4, 211, 183); /* Cor rosa do título */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    font-size: 2em; /* Tamanho maior do texto */
+}
+.sobre-texto h3 {
+     color: rgb(4, 211, 183); /* Cor rosa do título */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    font-size: 2em; /* Tamanho maior do texto */
+}
+/* Container dos cards de valores */
+.valores {
+    display: flex; /* Flexbox para alinhar os cards */
+    flex-wrap: wrap; /*Quebra de linha em telas menores */
+    gap: 20px; /* Espaço entre os cards */
+}
+/* Cada card de valor */
+.valor-card {
+    background-color: rgb(84, 207, 218); /* Fundo claro para destaque */
+    padding: 20px; /* Espaço interno do card */
+    border-radius: 10px; /* Bordas arredondadas */
+    flex: 1 1 200px; /*Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0,0,0,0.1); /* Sombra leve */
+}
+.valor-card2 {
+    background-color: rgb(84, 207, 218); /* Fundo claro para destaque */
+    padding: 20px; /* Espaço interno do card */
+    border-radius: 10px; /* Bordas arredondadas */
+    flex: 1 1 200px; /*Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0,0,0,0.1); /* Sombra leve */
+}
+/* Título do card */
+.valor-card h4 {
+    color: #000000; /* rosa do título */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+/* Texto do card */
+.valor-card p {
+    font-size: 0.95em; /* Tamanho da fonte um pouco menor */
+    line-height: 1.4; /* Espaçamentp entre linhas para melhor leitura */
+}
+footer {
+    background-color: #56fff9;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
+.hero {
+    position: relative; /*Neccessário para posicionar o conteúdo sobre a imagem*/
+    width: 100%;
+    height: 50vh; /*Ocupa toda ou parcialmente a altura da tela*/
+    overflow: hidden; /*Evita que a imagem ultrapasse a seção*/ 
+}
+/*Imagem do banner*/
+.hero-img {
+    width: 100%; /*Ocupa toda a largura*/
+    height: 100%; /*Ocupa toda a altura*/
+    object-fit: cover; /*Corta e ajusta a imagem proporcionalmente*/
+}
+/*Coluna da imagem*/
+.sobre-imagem img {
+    width: 100%; /*Ocupa toda largura disponível da coluna*/
+    max-width: 400px; /*Limita o tamanho máximo da imagem*/
+    border-radius: 10px; /*Bordas arredondadas*/
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /*Sombra leve*/
+}
+.hero h2 {
+    color: rgb(4, 211, 183); /* Cor rosa do título */
+    text-align: center;
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    font-size: 2em; /* Tamanho maior do texto */
+}
